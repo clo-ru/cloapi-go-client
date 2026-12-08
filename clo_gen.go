@@ -502,133 +502,133 @@ type Dependendcies struct {
 	Value        int `json:"value"`
 }
 
-// DetailedAccountBalanceSchemaD27d4025 defines model for DetailedAccountBalanceSchema_d27d4025.
-type DetailedAccountBalanceSchemaD27d4025 struct {
+// DetailedAccountBalanceSchema3e8ad011 defines model for DetailedAccountBalanceSchema_3e8ad011.
+type DetailedAccountBalanceSchema3e8ad011 struct {
 	Result *AccountBalanceSchema `json:"result,omitempty"`
 }
 
-// DetailedBackupDownloadUrlSchemaF5b82158 defines model for DetailedBackupDownloadUrlSchema_f5b82158.
-type DetailedBackupDownloadUrlSchemaF5b82158 struct {
+// DetailedBackupDownloadUrlSchema88529187 defines model for DetailedBackupDownloadUrlSchema_88529187.
+type DetailedBackupDownloadUrlSchema88529187 struct {
 	Result *BackupDownloadUrlSchema `json:"result,omitempty"`
 }
 
-// DetailedDbaasBackupSchema0dcd4a24 defines model for DetailedDbaasBackupSchema_0dcd4a24.
-type DetailedDbaasBackupSchema0dcd4a24 struct {
+// DetailedDbaasBackupSchemaEf35b82f defines model for DetailedDbaasBackupSchema_ef35b82f.
+type DetailedDbaasBackupSchemaEf35b82f struct {
 	Result *DbaasBackupSchema `json:"result,omitempty"`
 }
 
-// DetailedDbaasClusterConfigSchemaE2f5faa3 defines model for DetailedDbaasClusterConfigSchema_e2f5faa3.
-type DetailedDbaasClusterConfigSchemaE2f5faa3 struct {
+// DetailedDbaasClusterConfigSchemaBb011fe0 defines model for DetailedDbaasClusterConfigSchema_bb011fe0.
+type DetailedDbaasClusterConfigSchemaBb011fe0 struct {
 	Result *DbaasClusterConfigSchema `json:"result,omitempty"`
 }
 
-// DetailedDbaasClusterSchemaB5f86df8 defines model for DetailedDbaasClusterSchema_b5f86df8.
-type DetailedDbaasClusterSchemaB5f86df8 struct {
+// DetailedDbaasClusterSchemaAb33257b defines model for DetailedDbaasClusterSchema_ab33257b.
+type DetailedDbaasClusterSchemaAb33257b struct {
 	Result *DbaasClusterSchema `json:"result,omitempty"`
 }
 
-// DetailedDbaasDatababaseSchema3f4b6eef defines model for DetailedDbaasDatababaseSchema_3f4b6eef.
-type DetailedDbaasDatababaseSchema3f4b6eef struct {
+// DetailedDbaasDatababaseSchema02a22ea1 defines model for DetailedDbaasDatababaseSchema_02a22ea1.
+type DetailedDbaasDatababaseSchema02a22ea1 struct {
 	Result *DbaasDatababaseSchema `json:"result,omitempty"`
 }
 
-// DetailedGenerateKeyPairResultSchema20aa3768 defines model for DetailedGenerateKeyPairResultSchema_20aa3768.
-type DetailedGenerateKeyPairResultSchema20aa3768 struct {
+// DetailedGenerateKeyPairResultSchemaDe658385 defines model for DetailedGenerateKeyPairResultSchema_de658385.
+type DetailedGenerateKeyPairResultSchemaDe658385 struct {
 	Result *GenerateKeyPairResultSchema `json:"result,omitempty"`
 }
 
-// DetailedIdResponseSchema03dd2384 defines model for DetailedIdResponseSchema_03dd2384.
-type DetailedIdResponseSchema03dd2384 struct {
+// DetailedIdResponseSchema00374de1 defines model for DetailedIdResponseSchema_00374de1.
+type DetailedIdResponseSchema00374de1 struct {
 	Result *IdResponseSchema `json:"result,omitempty"`
 }
 
-// DetailedIdResponseSchema2f3baf34 defines model for DetailedIdResponseSchema_2f3baf34.
-type DetailedIdResponseSchema2f3baf34 struct {
+// DetailedIdResponseSchema51d7cfc1 defines model for DetailedIdResponseSchema_51d7cfc1.
+type DetailedIdResponseSchema51d7cfc1 struct {
 	Result *IdResponseSchema `json:"result,omitempty"`
 }
 
-// DetailedIdResponseSchema48390fb4 defines model for DetailedIdResponseSchema_48390fb4.
-type DetailedIdResponseSchema48390fb4 struct {
+// DetailedIdResponseSchema7106ada3 defines model for DetailedIdResponseSchema_7106ada3.
+type DetailedIdResponseSchema7106ada3 struct {
 	Result *IdResponseSchema `json:"result,omitempty"`
 }
 
-// DetailedIdResponseSchema5a634633 defines model for DetailedIdResponseSchema_5a634633.
-type DetailedIdResponseSchema5a634633 struct {
+// DetailedIdResponseSchema7d78634f defines model for DetailedIdResponseSchema_7d78634f.
+type DetailedIdResponseSchema7d78634f struct {
 	Result *IdResponseSchema `json:"result,omitempty"`
 }
 
-// DetailedIdResponseSchema7d0bc155 defines model for DetailedIdResponseSchema_7d0bc155.
-type DetailedIdResponseSchema7d0bc155 struct {
+// DetailedIdResponseSchema8508dfa9 defines model for DetailedIdResponseSchema_8508dfa9.
+type DetailedIdResponseSchema8508dfa9 struct {
 	Result *IdResponseSchema `json:"result,omitempty"`
 }
 
-// DetailedIdResponseSchema87367cb9 defines model for DetailedIdResponseSchema_87367cb9.
-type DetailedIdResponseSchema87367cb9 struct {
+// DetailedIdResponseSchemaCdd9a2e4 defines model for DetailedIdResponseSchema_cdd9a2e4.
+type DetailedIdResponseSchemaCdd9a2e4 struct {
 	Result *IdResponseSchema `json:"result,omitempty"`
 }
 
-// DetailedIdResponseSchema9a21ecd7 defines model for DetailedIdResponseSchema_9a21ecd7.
-type DetailedIdResponseSchema9a21ecd7 struct {
+// DetailedIdResponseSchemaD53a6433 defines model for DetailedIdResponseSchema_d53a6433.
+type DetailedIdResponseSchemaD53a6433 struct {
 	Result *IdResponseSchema `json:"result,omitempty"`
 }
 
-// DetailedIdResponseSchemaA64a5ecf defines model for DetailedIdResponseSchema_a64a5ecf.
-type DetailedIdResponseSchemaA64a5ecf struct {
+// DetailedIdResponseSchemaD9105c52 defines model for DetailedIdResponseSchema_d9105c52.
+type DetailedIdResponseSchemaD9105c52 struct {
 	Result *IdResponseSchema `json:"result,omitempty"`
 }
 
-// DetailedIdResponseSchemaAefe5f67 defines model for DetailedIdResponseSchema_aefe5f67.
-type DetailedIdResponseSchemaAefe5f67 struct {
+// DetailedIdResponseSchemaE21d262a defines model for DetailedIdResponseSchema_e21d262a.
+type DetailedIdResponseSchemaE21d262a struct {
 	Result *IdResponseSchema `json:"result,omitempty"`
 }
 
-// DetailedIdResponseSchemaD51950bb defines model for DetailedIdResponseSchema_d51950bb.
-type DetailedIdResponseSchemaD51950bb struct {
+// DetailedIdResponseSchemaEf228d2b defines model for DetailedIdResponseSchema_ef228d2b.
+type DetailedIdResponseSchemaEf228d2b struct {
 	Result *IdResponseSchema `json:"result,omitempty"`
 }
 
-// DetailedKeyPairSchema9f8bc307 defines model for DetailedKeyPairSchema_9f8bc307.
-type DetailedKeyPairSchema9f8bc307 struct {
+// DetailedKeyPairSchema759d1ab1 defines model for DetailedKeyPairSchema_759d1ab1.
+type DetailedKeyPairSchema759d1ab1 struct {
 	Result *KeyPairSchema `json:"result,omitempty"`
 }
 
-// DetailedLBDetailResponseSchemaB50b258d defines model for DetailedLBDetailResponseSchema_b50b258d.
-type DetailedLBDetailResponseSchemaB50b258d struct {
+// DetailedLBDetailResponseSchemaD3749125 defines model for DetailedLBDetailResponseSchema_d3749125.
+type DetailedLBDetailResponseSchemaD3749125 struct {
 	Result *LBDetailResponseSchema `json:"result,omitempty"`
 }
 
-// DetailedLbStatSchema40af05fa defines model for DetailedLbStatSchema_40af05fa.
-type DetailedLbStatSchema40af05fa struct {
+// DetailedLbStatSchemaE8e734d1 defines model for DetailedLbStatSchema_e8e734d1.
+type DetailedLbStatSchemaE8e734d1 struct {
 	Result *LbStatSchema `json:"result,omitempty"`
 }
 
-// DetailedLicenseSchemaE54cf632 defines model for DetailedLicenseSchema_e54cf632.
-type DetailedLicenseSchemaE54cf632 struct {
+// DetailedLicenseSchema98dbe78f defines model for DetailedLicenseSchema_98dbe78f.
+type DetailedLicenseSchema98dbe78f struct {
 	Result *LicenseSchema `json:"result,omitempty"`
 }
 
-// DetailedProjectDetailSchema720312c3 defines model for DetailedProjectDetailSchema_720312c3.
-type DetailedProjectDetailSchema720312c3 struct {
+// DetailedProjectDetailSchemaD9f0a9f0 defines model for DetailedProjectDetailSchema_d9f0a9f0.
+type DetailedProjectDetailSchemaD9f0a9f0 struct {
 	Result *ProjectDetailSchema `json:"result,omitempty"`
 }
 
-// DetailedRuleDetailResponseSchema97e4482d defines model for DetailedRuleDetailResponseSchema_97e4482d.
-type DetailedRuleDetailResponseSchema97e4482d struct {
+// DetailedRuleDetailResponseSchemaB45c803d defines model for DetailedRuleDetailResponseSchema_b45c803d.
+type DetailedRuleDetailResponseSchemaB45c803d struct {
 	Result *RuleDetailResponseSchema `json:"result,omitempty"`
 }
 
-// DetailedS3UserCreateKeysSchemaEf7ea19c defines model for DetailedS3UserCreateKeysSchema_ef7ea19c.
-type DetailedS3UserCreateKeysSchemaEf7ea19c struct {
+// DetailedS3UserCreateKeysSchema00650703 defines model for DetailedS3UserCreateKeysSchema_00650703.
+type DetailedS3UserCreateKeysSchema00650703 struct {
 	Result *S3UserCreateKeysSchema `json:"result,omitempty"`
 }
 
-// DetailedS3UserKeysSchemaBf337d3e defines model for DetailedS3UserKeysSchema_bf337d3e.
-type DetailedS3UserKeysSchemaBf337d3e struct {
+// DetailedS3UserKeysSchemaD5521527 defines model for DetailedS3UserKeysSchema_d5521527.
+type DetailedS3UserKeysSchemaD5521527 struct {
 	Result *S3UserKeysSchema `json:"result,omitempty"`
 }
 
-// DetailedS3UserSchemaA6b5caa0 defines model for DetailedS3UserSchema_a6b5caa0.
-type DetailedS3UserSchemaA6b5caa0 struct {
+// DetailedS3UserSchema7725acb8 defines model for DetailedS3UserSchema_7725acb8.
+type DetailedS3UserSchema7725acb8 struct {
 	Result *S3UserSchema `json:"result,omitempty"`
 }
 
@@ -749,74 +749,74 @@ type LimitSchema struct {
 // LimitType An enumeration.
 type LimitType string
 
-// ListDatastoreSchema97d633a4 defines model for ListDatastoreSchema_97d633a4.
-type ListDatastoreSchema97d633a4 struct {
+// ListDatastoreSchema6f8f6d35 defines model for ListDatastoreSchema_6f8f6d35.
+type ListDatastoreSchema6f8f6d35 struct {
 	Count  int                `json:"count"`
 	Result *[]DatastoreSchema `json:"result,omitempty"`
 }
 
-// ListDbaasBackupSchemaDa278a4d defines model for ListDbaasBackupSchema_da278a4d.
-type ListDbaasBackupSchemaDa278a4d struct {
+// ListDbaasBackupSchemaF65589ef defines model for ListDbaasBackupSchema_f65589ef.
+type ListDbaasBackupSchemaF65589ef struct {
 	Count  int                  `json:"count"`
 	Result *[]DbaasBackupSchema `json:"result,omitempty"`
 }
 
-// ListDbaasClusterSchemaDecacbe4 defines model for ListDbaasClusterSchema_decacbe4.
-type ListDbaasClusterSchemaDecacbe4 struct {
+// ListDbaasClusterSchemaF9646c42 defines model for ListDbaasClusterSchema_f9646c42.
+type ListDbaasClusterSchemaF9646c42 struct {
 	Count  int                   `json:"count"`
 	Result *[]DbaasClusterSchema `json:"result,omitempty"`
 }
 
-// ListDbaasDatababaseSchema7bc68b5a defines model for ListDbaasDatababaseSchema_7bc68b5a.
-type ListDbaasDatababaseSchema7bc68b5a struct {
+// ListDbaasDatababaseSchema1b482c48 defines model for ListDbaasDatababaseSchema_1b482c48.
+type ListDbaasDatababaseSchema1b482c48 struct {
 	Count  int                      `json:"count"`
 	Result *[]DbaasDatababaseSchema `json:"result,omitempty"`
 }
 
-// ListDbaasDatababaseSchemaB884023a defines model for ListDbaasDatababaseSchema_b884023a.
-type ListDbaasDatababaseSchemaB884023a struct {
+// ListDbaasDatababaseSchemaCcd1f6b9 defines model for ListDbaasDatababaseSchema_ccd1f6b9.
+type ListDbaasDatababaseSchemaCcd1f6b9 struct {
 	Count  int                      `json:"count"`
 	Result *[]DbaasDatababaseSchema `json:"result,omitempty"`
 }
 
-// ListDbaasNodeSchemaC4aee9a2 defines model for ListDbaasNodeSchema_c4aee9a2.
-type ListDbaasNodeSchemaC4aee9a2 struct {
+// ListDbaasNodeSchemaFaba9380 defines model for ListDbaasNodeSchema_faba9380.
+type ListDbaasNodeSchemaFaba9380 struct {
 	Count  int                `json:"count"`
 	Result *[]DbaasNodeSchema `json:"result,omitempty"`
 }
 
-// ListLBDetailResponseSchemaA301630a defines model for ListLBDetailResponseSchema_a301630a.
-type ListLBDetailResponseSchemaA301630a struct {
+// ListLBDetailResponseSchema52df15cf defines model for ListLBDetailResponseSchema_52df15cf.
+type ListLBDetailResponseSchema52df15cf struct {
 	Count  int                       `json:"count"`
 	Result *[]LBDetailResponseSchema `json:"result,omitempty"`
 }
 
-// ListLicenseOfferSchema2db08b03 defines model for ListLicenseOfferSchema_2db08b03.
-type ListLicenseOfferSchema2db08b03 struct {
+// ListLicenseOfferSchemaC453bafe defines model for ListLicenseOfferSchema_c453bafe.
+type ListLicenseOfferSchemaC453bafe struct {
 	Count  int                   `json:"count"`
 	Result *[]LicenseOfferSchema `json:"result,omitempty"`
 }
 
-// ListLicenseSchema26a2a96f defines model for ListLicenseSchema_26a2a96f.
-type ListLicenseSchema26a2a96f struct {
+// ListLicenseSchema9a616cbb defines model for ListLicenseSchema_9a616cbb.
+type ListLicenseSchema9a616cbb struct {
 	Count  int              `json:"count"`
 	Result *[]LicenseSchema `json:"result,omitempty"`
 }
 
-// ListRuleDetailResponseSchema424fb8ec defines model for ListRuleDetailResponseSchema_424fb8ec.
-type ListRuleDetailResponseSchema424fb8ec struct {
+// ListRuleDetailResponseSchema9a1e89fa defines model for ListRuleDetailResponseSchema_9a1e89fa.
+type ListRuleDetailResponseSchema9a1e89fa struct {
 	Count  int                         `json:"count"`
 	Result *[]RuleDetailResponseSchema `json:"result,omitempty"`
 }
 
-// ListRuleDetailResponseSchema88acc078 defines model for ListRuleDetailResponseSchema_88acc078.
-type ListRuleDetailResponseSchema88acc078 struct {
+// ListRuleDetailResponseSchemaB7c83f4e defines model for ListRuleDetailResponseSchema_b7c83f4e.
+type ListRuleDetailResponseSchemaB7c83f4e struct {
 	Count  int                         `json:"count"`
 	Result *[]RuleDetailResponseSchema `json:"result,omitempty"`
 }
 
-// ListS3UserSchema3d91dfa2 defines model for ListS3UserSchema_3d91dfa2.
-type ListS3UserSchema3d91dfa2 struct {
+// ListS3UserSchemaCf01cef2 defines model for ListS3UserSchema_cf01cef2.
+type ListS3UserSchemaCf01cef2 struct {
 	Count  int             `json:"count"`
 	Result *[]S3UserSchema `json:"result,omitempty"`
 }
@@ -1576,6 +1576,12 @@ type ServerChangePasswordJSONBody struct {
 	Password string `json:"password"`
 }
 
+// ServerRebuildJSONBody defines parameters for ServerRebuild.
+type ServerRebuildJSONBody struct {
+	ImageUuid openapi_types.UUID `json:"image_uuid"`
+	Keypairs  *[]string          `json:"keypairs,omitempty"`
+}
+
 // ServerResizeJSONBody defines parameters for ServerResize.
 type ServerResizeJSONBody struct {
 	Ram   int `json:"ram"`
@@ -1725,6 +1731,9 @@ type ServerAddLicenseJSONRequestBody ServerAddLicenseJSONBody
 
 // ServerChangePasswordJSONRequestBody defines body for ServerChangePassword for application/json ContentType.
 type ServerChangePasswordJSONRequestBody ServerChangePasswordJSONBody
+
+// ServerRebuildJSONRequestBody defines body for ServerRebuild for application/json ContentType.
+type ServerRebuildJSONRequestBody ServerRebuildJSONBody
 
 // ServerResizeJSONRequestBody defines body for ServerResize for application/json ContentType.
 type ServerResizeJSONRequestBody ServerResizeJSONBody
@@ -2812,6 +2821,20 @@ type ClientInterface interface {
 	//
 	// Corresponds with POST /v2/servers/{object_id}/reboot (the `ServerReboot` operationId).
 	ServerReboot(ctx context.Context, objectId string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// ServerRebuildWithBody Server rebuild
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v2/servers/{object_id}/rebuild (the `ServerRebuild` operationId).
+	ServerRebuildWithBody(ctx context.Context, objectId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// ServerRebuild Server rebuild
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v2/servers/{object_id}/rebuild (the `ServerRebuild` operationId).
+	ServerRebuild(ctx context.Context, objectId string, body ServerRebuildJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// ServerRescue Server enable rescue mode
 	//
@@ -5286,6 +5309,40 @@ func (c *Client) ServerChangePassword(ctx context.Context, objectId string, body
 // Corresponds with POST /v2/servers/{object_id}/reboot (the `ServerReboot` operationId).
 func (c *Client) ServerReboot(ctx context.Context, objectId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewServerRebootRequest(c.Server, objectId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// ServerRebuildWithBody Server rebuild
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v2/servers/{object_id}/rebuild (the `ServerRebuild` operationId).
+func (c *Client) ServerRebuildWithBody(ctx context.Context, objectId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewServerRebuildRequestWithBody(c.Server, objectId, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// ServerRebuild Server rebuild
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v2/servers/{object_id}/rebuild (the `ServerRebuild` operationId).
+func (c *Client) ServerRebuild(ctx context.Context, objectId string, body ServerRebuildJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewServerRebuildRequest(c.Server, objectId, body)
 	if err != nil {
 		return nil, err
 	}
@@ -9872,6 +9929,53 @@ func NewServerRebootRequest(server string, objectId string) (*http.Request, erro
 	return req, nil
 }
 
+// NewServerRebuildRequest calls the generic ServerRebuild builder with application/json body
+func NewServerRebuildRequest(server string, objectId string, body ServerRebuildJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewServerRebuildRequestWithBody(server, objectId, "application/json", bodyReader)
+}
+
+// NewServerRebuildRequestWithBody constructs an http.Request for the ServerRebuild method, with any body, and a specified content type
+func NewServerRebuildRequestWithBody(server string, objectId string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "object_id", objectId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v2/servers/%s/rebuild", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
 // NewServerRescueRequest constructs an http.Request for the ServerRescue method
 func NewServerRescueRequest(server string, objectId string) (*http.Request, error) {
 	var err error
@@ -10752,6 +10856,7 @@ type ClientWithResponsesInterface interface {
 	ServerAddLicenseWithResponse(ctx context.Context, objectId string, body ServerAddLicenseJSONRequestBody, reqEditors ...RequestEditorFn) (*ServerAddLicenseResponse, error)
 	ServerChangePasswordWithResponse(ctx context.Context, objectId string, body ServerChangePasswordJSONRequestBody, reqEditors ...RequestEditorFn) (*ServerChangePasswordResponse, error)
 	ServerRebootWithResponse(ctx context.Context, objectId string, reqEditors ...RequestEditorFn) (*ServerRebootResponse, error)
+	ServerRebuildWithResponse(ctx context.Context, objectId string, body ServerRebuildJSONRequestBody, reqEditors ...RequestEditorFn) (*ServerRebuildResponse, error)
 	ServerRescueWithResponse(ctx context.Context, objectId string, reqEditors ...RequestEditorFn) (*ServerRescueResponse, error)
 	ServerResizeWithResponse(ctx context.Context, objectId string, body ServerResizeJSONRequestBody, reqEditors ...RequestEditorFn) (*ServerResizeResponse, error)
 	CreateServerSnapshotWithResponse(ctx context.Context, objectId string, body CreateServerSnapshotJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateServerSnapshotResponse, error)
@@ -11247,7 +11352,7 @@ func (c *ClientWithResponses) AccountBalanceWithResponse(ctx context.Context, re
 type AccountBalanceResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedAccountBalanceSchemaD27d4025
+	OK           *DetailedAccountBalanceSchema3e8ad011
 	Error        *ApiError
 }
 
@@ -11375,7 +11480,7 @@ func (c *ClientWithResponses) DbaasBackupDetailWithResponse(ctx context.Context,
 type DbaasBackupDetailResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedDbaasBackupSchema0dcd4a24
+	OK           *DetailedDbaasBackupSchemaEf35b82f
 	Error        *ApiError
 }
 
@@ -11442,7 +11547,7 @@ func (c *ClientWithResponses) DbaasBackupDownloadWithResponse(ctx context.Contex
 type DbaasBackupDownloadResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedBackupDownloadUrlSchemaF5b82158
+	OK           *DetailedBackupDownloadUrlSchema88529187
 	Error        *ApiError
 }
 
@@ -11570,7 +11675,7 @@ func (c *ClientWithResponses) DbaasClusterDetailWithResponse(ctx context.Context
 type DbaasClusterDetailResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedDbaasClusterSchemaB5f86df8
+	OK           *DetailedDbaasClusterSchemaAb33257b
 	Error        *ApiError
 }
 
@@ -11704,7 +11809,7 @@ func (c *ClientWithResponses) DbaasClusterBackupWithResponse(ctx context.Context
 type DbaasClusterBackupResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedIdResponseSchemaA64a5ecf
+	OK           *DetailedIdResponseSchema8508dfa9
 	Error        *ApiError
 }
 
@@ -11905,7 +12010,7 @@ func (c *ClientWithResponses) DbaasClusterConfigWithResponse(ctx context.Context
 type DbaasClusterConfigResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedDbaasClusterConfigSchemaE2f5faa3
+	OK           *DetailedDbaasClusterConfigSchemaBb011fe0
 	Error        *ApiError
 }
 
@@ -11972,7 +12077,7 @@ func (c *ClientWithResponses) ClusterDbaasDatabasesListWithResponse(ctx context.
 type ClusterDbaasDatabasesListResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *ListDbaasDatababaseSchemaB884023a
+	OK           *ListDbaasDatababaseSchemaCcd1f6b9
 	Error        *ApiError
 }
 
@@ -12039,7 +12144,7 @@ func (c *ClientWithResponses) ClusterAddDatabaseWithResponse(ctx context.Context
 type ClusterAddDatabaseResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedIdResponseSchema7d0bc155
+	OK           *DetailedIdResponseSchema7106ada3
 	Error        *ApiError
 }
 
@@ -12106,7 +12211,7 @@ func (c *ClientWithResponses) ClusterDbaasNodesListWithResponse(ctx context.Cont
 type ClusterDbaasNodesListResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *ListDbaasNodeSchemaC4aee9a2
+	OK           *ListDbaasNodeSchemaFaba9380
 	Error        *ApiError
 }
 
@@ -12502,7 +12607,7 @@ func (c *ClientWithResponses) DbaasDatabaseDetailWithResponse(ctx context.Contex
 type DbaasDatabaseDetailResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedDbaasDatababaseSchema3f4b6eef
+	OK           *DetailedDbaasDatababaseSchema02a22ea1
 	Error        *ApiError
 }
 
@@ -12569,7 +12674,7 @@ func (c *ClientWithResponses) ClusterDatabaseBackupWithResponse(ctx context.Cont
 type ClusterDatabaseBackupResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedIdResponseSchema48390fb4
+	OK           *DetailedIdResponseSchemaD9105c52
 	Error        *ApiError
 }
 
@@ -12898,7 +13003,7 @@ func (c *ClientWithResponses) KeypairDetailWithResponse(ctx context.Context, obj
 type KeypairDetailResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedKeyPairSchema9f8bc307
+	OK           *DetailedKeyPairSchema759d1ab1
 	Error        *ApiError
 }
 
@@ -12965,7 +13070,7 @@ func (c *ClientWithResponses) AvailableLicensesListWithResponse(ctx context.Cont
 type AvailableLicensesListResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *ListLicenseOfferSchema2db08b03
+	OK           *ListLicenseOfferSchemaC453bafe
 	Error        *ApiError
 }
 
@@ -13093,7 +13198,7 @@ func (c *ClientWithResponses) LicenseDetailsWithResponse(ctx context.Context, ob
 type LicenseDetailsResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedLicenseSchemaE54cf632
+	OK           *DetailedLicenseSchema98dbe78f
 	Error        *ApiError
 }
 
@@ -13489,7 +13594,7 @@ func (c *ClientWithResponses) RuleDetailWithResponse(ctx context.Context, object
 type RuleDetailResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedRuleDetailResponseSchema97e4482d
+	OK           *DetailedRuleDetailResponseSchemaB45c803d
 	Error        *ApiError
 }
 
@@ -13751,7 +13856,7 @@ func (c *ClientWithResponses) LoadBalancerDetailWithResponse(ctx context.Context
 type LoadBalancerDetailResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedLBDetailResponseSchemaB50b258d
+	OK           *DetailedLBDetailResponseSchemaD3749125
 	Error        *ApiError
 }
 
@@ -13885,7 +13990,7 @@ func (c *ClientWithResponses) RuleListWithResponse(ctx context.Context, objectId
 type RuleListResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *ListRuleDetailResponseSchema88acc078
+	OK           *ListRuleDetailResponseSchema9a1e89fa
 	Error        *ApiError
 }
 
@@ -13952,7 +14057,7 @@ func (c *ClientWithResponses) RuleCreateWithResponse(ctx context.Context, object
 type RuleCreateResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedIdResponseSchemaAefe5f67
+	OK           *DetailedIdResponseSchema00374de1
 	Error        *ApiError
 }
 
@@ -14086,7 +14191,7 @@ func (c *ClientWithResponses) LoadBalancerStatWithResponse(ctx context.Context, 
 type LoadBalancerStatResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedLbStatSchema40af05fa
+	OK           *DetailedLbStatSchemaE8e734d1
 	Error        *ApiError
 }
 
@@ -14421,7 +14526,7 @@ func (c *ClientWithResponses) ProjectCreateWithResponse(ctx context.Context, bod
 type ProjectCreateResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedIdResponseSchema5a634633
+	OK           *DetailedIdResponseSchemaEf228d2b
 	Error        *ApiError
 }
 
@@ -14817,7 +14922,7 @@ func (c *ClientWithResponses) ProjectBackupListWithResponse(ctx context.Context,
 type ProjectBackupListResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *ListDbaasBackupSchemaDa278a4d
+	OK           *ListDbaasBackupSchemaF65589ef
 	Error        *ApiError
 }
 
@@ -14884,7 +14989,7 @@ func (c *ClientWithResponses) DbaasClustersListWithResponse(ctx context.Context,
 type DbaasClustersListResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *ListDbaasClusterSchemaDecacbe4
+	OK           *ListDbaasClusterSchemaF9646c42
 	Error        *ApiError
 }
 
@@ -14951,7 +15056,7 @@ func (c *ClientWithResponses) DbaasClusterCreateWithResponse(ctx context.Context
 type DbaasClusterCreateResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedIdResponseSchemaD51950bb
+	OK           *DetailedIdResponseSchema51d7cfc1
 	Error        *ApiError
 }
 
@@ -15018,7 +15123,7 @@ func (c *ClientWithResponses) ProjectDbaasDatabasesListWithResponse(ctx context.
 type ProjectDbaasDatabasesListResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *ListDbaasDatababaseSchema7bc68b5a
+	OK           *ListDbaasDatababaseSchema1b482c48
 	Error        *ApiError
 }
 
@@ -15085,7 +15190,7 @@ func (c *ClientWithResponses) ProjectDbaasDatastoresWithResponse(ctx context.Con
 type ProjectDbaasDatastoresResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *ListDatastoreSchema97d633a4
+	OK           *ListDatastoreSchema6f8f6d35
 	Error        *ApiError
 }
 
@@ -15219,7 +15324,7 @@ func (c *ClientWithResponses) ProjectDetailWithResponse(ctx context.Context, obj
 type ProjectDetailResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedProjectDetailSchema720312c3
+	OK           *DetailedProjectDetailSchemaD9f0a9f0
 	Error        *ApiError
 }
 
@@ -15420,7 +15525,7 @@ func (c *ClientWithResponses) ImportKeypairWithResponse(ctx context.Context, obj
 type ImportKeypairResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedKeyPairSchema9f8bc307
+	OK           *DetailedKeyPairSchema759d1ab1
 	Error        *ApiError
 }
 
@@ -15487,7 +15592,7 @@ func (c *ClientWithResponses) GenerateKeypairWithResponse(ctx context.Context, o
 type GenerateKeypairResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedGenerateKeyPairResultSchema20aa3768
+	OK           *DetailedGenerateKeyPairResultSchemaDe658385
 	Error        *ApiError
 }
 
@@ -15688,7 +15793,7 @@ func (c *ClientWithResponses) LoadBalancerListWithResponse(ctx context.Context, 
 type LoadBalancerListResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *ListLBDetailResponseSchemaA301630a
+	OK           *ListLBDetailResponseSchema52df15cf
 	Error        *ApiError
 }
 
@@ -15755,7 +15860,7 @@ func (c *ClientWithResponses) LoadBalancerCreateWithResponse(ctx context.Context
 type LoadBalancerCreateResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedIdResponseSchema2f3baf34
+	OK           *DetailedIdResponseSchema7d78634f
 	Error        *ApiError
 }
 
@@ -15822,7 +15927,7 @@ func (c *ClientWithResponses) ProjectRuleListWithResponse(ctx context.Context, o
 type ProjectRuleListResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *ListRuleDetailResponseSchema424fb8ec
+	OK           *ListRuleDetailResponseSchemaB7c83f4e
 	Error        *ApiError
 }
 
@@ -16157,7 +16262,7 @@ func (c *ClientWithResponses) S3UsersListWithResponse(ctx context.Context, objec
 type S3UsersListResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *ListS3UserSchema3d91dfa2
+	OK           *ListS3UserSchemaCf01cef2
 	Error        *ApiError
 }
 
@@ -16224,7 +16329,7 @@ func (c *ClientWithResponses) S3UserCreateWithResponse(ctx context.Context, obje
 type S3UserCreateResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedIdResponseSchema9a21ecd7
+	OK           *DetailedIdResponseSchemaCdd9a2e4
 	Error        *ApiError
 }
 
@@ -16358,7 +16463,7 @@ func (c *ClientWithResponses) ServerCreateWithResponse(ctx context.Context, obje
 type ServerCreateResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedIdResponseSchema03dd2384
+	OK           *DetailedIdResponseSchemaE21d262a
 	Error        *ApiError
 }
 
@@ -17089,7 +17194,7 @@ func (c *ClientWithResponses) S3GetUserKeysWithResponse(ctx context.Context, obj
 type S3GetUserKeysResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedS3UserKeysSchemaBf337d3e
+	OK           *DetailedS3UserKeysSchemaD5521527
 	Error        *ApiError
 }
 
@@ -17156,7 +17261,7 @@ func (c *ClientWithResponses) S3GenUserKeysWithResponse(ctx context.Context, obj
 type S3GenUserKeysResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedS3UserCreateKeysSchemaEf7ea19c
+	OK           *DetailedS3UserCreateKeysSchema00650703
 	Error        *ApiError
 }
 
@@ -17223,7 +17328,7 @@ func (c *ClientWithResponses) S3UserDetailsWithResponse(ctx context.Context, obj
 type S3UserDetailsResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedS3UserSchemaA6b5caa0
+	OK           *DetailedS3UserSchema7725acb8
 	Error        *ApiError
 }
 
@@ -17820,7 +17925,7 @@ func (c *ClientWithResponses) ServerLicensesWithResponse(ctx context.Context, ob
 type ServerLicensesResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *ListLicenseSchema26a2a96f
+	OK           *ListLicenseSchema9a616cbb
 	Error        *ApiError
 }
 
@@ -17887,7 +17992,7 @@ func (c *ClientWithResponses) ServerAddLicenseWithResponse(ctx context.Context, 
 type ServerAddLicenseResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
-	OK           *DetailedIdResponseSchema87367cb9
+	OK           *DetailedIdResponseSchemaD53a6433
 	Error        *ApiError
 }
 
@@ -18043,6 +18148,73 @@ func ParseServerRebootResponse(rsp *http.Response) (*ServerRebootResponse, error
 	}
 
 	response := &ServerRebootResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	status := rsp.StatusCode
+	contentType := rsp.Header.Get("Content-Type")
+
+	if status >= 400 {
+		// Seed Code with the HTTP status; a "code" field in the body overrides it.
+		// This mirrors the v2 DefaultError semantics that consumers classify on.
+		apiErr := &ApiError{Code: status}
+		if strings.Contains(contentType, "json") {
+			if e := json.Unmarshal(bodyBytes, apiErr); e != nil {
+				apiErr = &ApiError{
+					Message:     "failed to unmarshal error response",
+					Description: string(bodyBytes),
+					Code:        status,
+				}
+			}
+		} else {
+			apiErr.Message = string(bodyBytes)
+		}
+		response.Error = apiErr
+		return response, apiErr
+	}
+	if strings.Contains(contentType, "json") && status >= 200 && status < 300 && len(bodyBytes) > 0 {
+		if err := json.Unmarshal(bodyBytes, &response.OK); err != nil {
+			return nil, fmt.Errorf("failed to unmarshal success response: %w", err)
+		}
+	}
+
+	return response, nil
+}
+
+func (c *ClientWithResponses) ServerRebuildWithResponse(ctx context.Context, objectId string, body ServerRebuildJSONRequestBody, reqEditors ...RequestEditorFn) (*ServerRebuildResponse, error) {
+	rsp, err := c.ServerRebuild(ctx, objectId, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseServerRebuildResponse(rsp)
+}
+
+type ServerRebuildResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	OK           *interface{}
+	Error        *ApiError
+}
+
+func (r ServerRebuildResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ParseServerRebuildResponse parses an HTTP response. On a non-2xx status it populates
+// the Error field AND returns it as the error, so callers can use the idiomatic
+// `resp, err := ...WithResponse(...); if cloapi.IsNotFound(err) { ... }` pattern.
+func ParseServerRebuildResponse(rsp *http.Response) (*ServerRebuildResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &ServerRebuildResponse{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
